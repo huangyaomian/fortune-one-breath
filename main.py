@@ -1,5 +1,6 @@
 import os
 TEXT = 'Your attention is the only fortune no one can take — spend it well.'
+assert 1 <= len(TEXT) <= 80
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
 with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
